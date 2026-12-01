@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Sahilkumar Yadav 👋
 
-<!--
-**sahilxplorex/sahilxplorex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a first-year Computer Engineering student, just starting my coding journey.
 
-Here are some ideas to get you started:
+## 🌱 What I know & what I'm learning
+- **Know:** C programming
+- **Learning next:** C++
+- Git & GitHub
+- Problem solving basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 What I'm working on
+- Building my first small projects in C
+- Uploading my practice code regularly
+
+## 📫 Contact
+- Email: sahiyadav2006@gmail.com
+
+
